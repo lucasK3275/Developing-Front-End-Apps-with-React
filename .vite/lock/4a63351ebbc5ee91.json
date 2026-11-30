@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/home/project/learning_react",
+  "configFile": null,
+  "mode": "development",
+  "pid": 1236,
+  "startTime": "linux:1793714810:234356093",
+  "urls": {
+    "local": [
+      "http://localhost:5177/"
+    ],
+    "network": []
+  }
+}
